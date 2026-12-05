@@ -1,6 +1,6 @@
 # Repository Catalog
 
-Every repository on the profile, grouped by category. Generated from the GitHub API — latest activity Nov 1, 2026. [← Back to profile](../README.md)
+Every repository on the profile, grouped by category. Generated from the GitHub API — latest activity Dec 4, 2026. [← Back to profile](../README.md)
 
 ## LLM & RAG
 
