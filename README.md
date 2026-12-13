@@ -69,7 +69,7 @@ I design and build AI systems end to end, from data pipelines and model architec
 
 ## Open Source
 
-<a href="profile/CATALOG.md"><picture><source media="(max-width: 600px)" srcset="profile/generated/opensource-m.svg"><img src="profile/generated/opensource.svg" width="100%" alt="Open Source: Open-source licensed 1/5, Forks 0, Pull requests · 12 mo 2, External repos contributed to 1. Contributed to slshoerackmarketing-png/sl-shoe-rack"></picture></a>
+<a href="profile/CATALOG.md"><picture><source media="(max-width: 600px)" srcset="profile/generated/opensource-m.svg"><img src="profile/generated/opensource.svg" width="100%" alt="Open Source: Open-source licensed 1/5, Forks 0, Pull requests · 12 mo 3, External repos contributed to 1. Contributed to slshoerackmarketing-png/sl-shoe-rack"></picture></a>
 
 ## Repository Explorer
 
@@ -132,4 +132,4 @@ I design and build AI systems end to end, from data pipelines and model architec
 
 <p align="center"><a href="https://manjunatha552355-rgb.github.io/manjunatha552355-rgb/"><b>Interactive Portfolio ↗</b></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/manjunatha-m-ai-ml-genai-llm"><b>LinkedIn</b></a> &nbsp;·&nbsp; <a href="https://aiandmlconsultants.com/"><b>Website</b></a> &nbsp;·&nbsp; <a href="mailto:manjunatha552355@gmail.com"><b>Email</b></a></p>
 
-<p align="center"><sub>Built from live GitHub data · latest activity Dec 11, 2026 · refreshed daily by GitHub Actions · <a href="profile/ARCHITECTURE.md">How this profile works</a></sub></p>
+<p align="center"><sub>Built from live GitHub data · latest activity Dec 13, 2026 · refreshed daily by GitHub Actions · <a href="profile/ARCHITECTURE.md">How this profile works</a></sub></p>
