@@ -1,17 +1,13 @@
 {
  "activity": {
-  "active_days": 11,
+  "active_days": 12,
   "best_day": {
    "count": 16,
    "date": "2026-09-15"
   },
-  "commits": 38,
-  "current_streak": 1,
+  "commits": 41,
+  "current_streak": 2,
   "days": [
-   [
-    "2025-12-14",
-    0
-   ],
    [
     "2025-12-15",
     0
@@ -1466,7 +1462,11 @@
    ],
    [
     "2026-12-13",
-    1
+    2
+   ],
+   [
+    "2026-12-14",
+    4
    ]
   ],
   "external_repos": [
@@ -1474,10 +1474,10 @@
   ],
   "issues": 1,
   "longest_streak": 2,
-  "pull_requests": 3,
+  "pull_requests": 5,
   "repos_created": 7,
   "reviews": 0,
-  "total": 49
+  "total": 54
  },
  "categories": [
   {
@@ -1513,7 +1513,7 @@
  ],
  "events": [
   {
-   "date": "2026-10-01T10:12:55Z",
+   "date": "2026-12-14T06:19:19Z",
    "detail": "Latest commit on main · TypeScript",
    "kind": "commit",
    "title": "cortextrace"
@@ -1672,37 +1672,42 @@
  },
  "languages": [
   {
-   "bytes": 607769,
-   "name": "Python",
-   "share": 0.40402355661238415
-  },
-  {
-   "bytes": 463982,
+   "bytes": 5499944,
    "name": "TypeScript",
-   "share": 0.3084389921896761
+   "share": 0.7865849010487572
   },
   {
-   "bytes": 164315,
+   "bytes": 674268,
+   "name": "Python",
+   "share": 0.09643171422478909
+  },
+  {
+   "bytes": 282076,
    "name": "JavaScript",
-   "share": 0.10923086025243786
+   "share": 0.04034163303266892
   },
   {
    "bytes": 151007,
    "name": "Kotlin",
-   "share": 0.10038416769095873
+   "share": 0.021596551919923126
   },
   {
-   "bytes": 81337,
+   "bytes": 140564,
+   "name": "Rust",
+   "share": 0.020103026509182186
+  },
+  {
+   "bytes": 106303,
    "name": "HTML",
-   "share": 0.054069990447327014
+   "share": 0.015203124747485799
   },
   {
-   "bytes": 35881,
-   "name": "CSS",
-   "share": 0.02385243280721616
+   "bytes": 138019,
+   "name": "Other",
+   "share": 0.019739048517193707
   }
  ],
- "latest_activity": "2026-12-13T16:12:37Z",
+ "latest_activity": "2026-12-14T06:19:25Z",
  "links": [
   {
    "label": "LinkedIn",
@@ -1723,56 +1728,18 @@
    "architecture": "https://github.com/manjunatha552355-rgb/cortextrace/blob/HEAD/docs/ARCHITECTURE.md",
    "archived": false,
    "branch": "main",
-   "cache_key": "2026-12-13T16:12:37Z|3a4718667772",
+   "cache_key": "2026-12-14T06:19:25Z|3a4718667772",
    "category": "AI Agents & Tooling",
-   "commits": 8,
+   "commits": 11,
    "created": "2026-09-17T11:56:35Z",
    "demo": null,
-   "description": "Local-first desktop observability, tracing and threat detection for AI agents (Claude Code, Cursor, MCP, OpenTelemetry)",
+   "description": "See, control and prove what AI agents do: local-first desktop app and self-hosted fleet server for Claude Code, Cursor, Codex and MCP. v2 beta",
    "docs": "https://github.com/manjunatha552355-rgb/cortextrace/tree/HEAD/docs",
-   "excerpt": "See what AI agents are doing on your computer, and get told when it looks risky. Cortextrace is a local-first desktop app for Windows, macOS and Linux. It discovers AI coding agents and AI tools on your machine and traces every session: commands, file changes, tool and MCP calls, network destinations, approvals. It also runs a real-time detection engine that explains why something is risky. Nothing leaves your machine unless you configure an export. > Cortextrace is a defensive observability tool. It runs visibly (window and tray), needs no elevated privileges, never bypasses OS security controls and never collects file contents. Download the installer for your platform from Releases: Launch it. The first-run guide shows exactly what is monitored and which agents it found, and lets you connect hooks. See docs/INSTALL.md. Requires Node.js 24+. Read docs/ARCHITECTURE.md for the full design, docs/EVENT_SCHEMA.md for the event model and docs/ADAPTERS.md to add an agent. - Installation · Privacy · Threat model - Architecture · Event schema · Detection & risk - Adapters, custom agents & API · Design decisions - Releasing & code signing · Contributing · Security policy The illustrated pro",
+   "excerpt": "CortexTrace is an open-source control plane for AI agents such as Claude Code, Cursor, Codex and Gemini CLI. It runs on Windows, macOS and Linux, needs no account, and sends nothing anywhere unless you set up an export. Use it on one computer, or connect every laptop, build server and Kubernetes node to a fleet server you host yourself. > Version 2 is in public beta. Use it on your own devices and report problems in Issues. Do not rely on it as your only security control yet. Version 1 watched agents on one computer. Version 2 can also stop them, and works for a whole organisation. Every feature with its status and its limits: feature reference. The gate starts in Observe, so nothing changes on day one. Switch it to Ask on risky or Enforce when you are ready. Blocking works for Claude Code, Codex, Cursor, agents built with the SDK, and MCP servers behind the proxy. Other agents are seen, not stopped. Devices decide on their own and keep working when the server is offline. The server signs policy, collects events, groups them into incidents and passes approvals on. Screens here show synthetic data of a fictional company. You approve in the app, in the fleet console or in Slack. Deta",
    "feature_source": "readme",
    "featured": true,
-   "features": [
-    {
-     "detail": "Claude Code, Claude Desktop/Cowork, Cursor, Codex, Gemini CLI, GitHub Copilot (VS Code + CLI), Antigravity, Windsurf, Cline, Roo Code, OpenCode, Aider, goose, Amp, Kiro, Ollama, LM Studio, llama.cpp, ChatGPT Desktop, MCP server processes, Python/Node agent frameworks, unidentified processes calling LLM APIs, and your own custom agents",
-     "title": "Discovers"
-    },
-    {
-     "detail": "process tree snapshots · network connection metadata · workspace file watching · native agent hooks (Claude Code, Cursor, Codex) · OpenTelemetry OTLP/HTTP · a local REST API",
-     "title": "Collects via"
-    },
-    {
-     "detail": "39 tested rules (destructive commands, download-and-execute, reverse shells, credential access, persistence, security-control tampering, exfiltration, prompt injection, tool poisoning, …), your policies, behavioural heuristics (mass changes, secret-access-then-egress, denied-then-executed) and learned activity baselines",
-     "title": "Detects"
-    },
-    {
-     "detail": "per-session and per-agent risk scores (0–100) broken down by 10 dimensions, each factor linked to its evidence",
-     "title": "Explains"
-    }
-   ],
-   "features_auto": [
-    {
-     "detail": "Claude Code, Claude Desktop/Cowork, Cursor, Codex, Gemini CLI, GitHub Copilot (VS Code + CLI), Antigravity, Windsurf, Cline, Roo Code, OpenCode, Aider, goose, Amp, Kiro, Ollama, LM Studio, llama.cpp, ChatGPT Desktop, MCP server processes, Python/Node agent frameworks, unidentified processes calling LLM APIs, and your own custom agents",
-     "title": "Discovers"
-    },
-    {
-     "detail": "process tree snapshots · network connection metadata · workspace file watching · native agent hooks (Claude Code, Cursor, Codex) · OpenTelemetry OTLP/HTTP · a local REST API",
-     "title": "Collects via"
-    },
-    {
-     "detail": "39 tested rules (destructive commands, download-and-execute, reverse shells, credential access, persistence, security-control tampering, exfiltration, prompt injection, tool poisoning, …), your policies, behavioural heuristics (mass changes, secret-access-then-egress, denied-then-executed) and learned activity baselines",
-     "title": "Detects"
-    },
-    {
-     "detail": "per-session and per-agent risk scores (0–100) broken down by 10 dimensions, each factor linked to its evidence",
-     "title": "Explains"
-    },
-    {
-     "detail": "SQLite (WAL, indexed) with retention, integrity checks and JSONL/CSV export",
-     "title": "Stores"
-    }
-   ],
+   "features": [],
+   "features_auto": [],
    "fork": false,
    "forks": 0,
    "full_name": "manjunatha552355-rgb/cortextrace",
@@ -1781,14 +1748,20 @@
    "id": "R_kgDOUesWGA",
    "language": "TypeScript",
    "languages": {
-    "CSS": 19908,
-    "HTML": 522,
-    "JavaScript": 140276,
-    "PowerShell": 865,
-    "Python": 19756,
-    "TypeScript": 463982
+    "C": 12543,
+    "CSS": 63622,
+    "Dockerfile": 874,
+    "Go Template": 1693,
+    "HCL": 14324,
+    "HTML": 25488,
+    "JavaScript": 258037,
+    "Python": 86255,
+    "Rust": 140564,
+    "Shell": 23477,
+    "Swift": 5513,
+    "TypeScript": 5499944
    },
-   "last_commit": "2026-10-01T10:12:55Z",
+   "last_commit": "2026-12-14T06:19:19Z",
    "license": "Apache-2.0",
    "manifest_hits": [
     ".github/workflows",
@@ -1798,19 +1771,22 @@
    ],
    "name": "cortextrace",
    "open_issues": 0,
-   "open_prs": 10,
+   "open_prs": 0,
    "override": {},
-   "pushed": "2026-12-13T16:12:37Z",
+   "pushed": "2026-12-14T06:19:25Z",
    "release": null,
-   "score": 9.747,
+   "score": 8.372,
    "stars": 2,
    "tagline": null,
    "tech": [
+    "Docker",
     "Electron",
     "GitHub Actions",
+    "Kubernetes",
     "Model Context Protocol",
     "OpenTelemetry",
-    "React"
+    "React",
+    "Terraform"
    ],
    "topics": [
     "ai-agents",
@@ -1823,7 +1799,11 @@
     "opentelemetry",
     "security",
     "threat-detection",
-    "tracing"
+    "tracing",
+    "ai-governance",
+    "ai-security",
+    "kubernetes",
+    "siem"
    ],
    "url": "https://github.com/manjunatha552355-rgb/cortextrace",
    "visibility": "PUBLIC",
@@ -1880,7 +1860,7 @@
     0,
     0,
     0,
-    0
+    3
    ]
   },
   {
@@ -2637,6 +2617,14 @@
    "items": [
     {
      "declared": false,
+     "name": "Docker",
+     "repos": [
+      "cortextrace",
+      "toon-llm"
+     ]
+    },
+    {
+     "declared": false,
      "name": "Cloudflare Workers",
      "repos": [
       "AURA-AI-Assistant"
@@ -2644,14 +2632,21 @@
     },
     {
      "declared": false,
-     "name": "Docker",
+     "name": "GitHub Actions",
      "repos": [
-      "toon-llm"
+      "cortextrace"
      ]
     },
     {
      "declared": false,
-     "name": "GitHub Actions",
+     "name": "Kubernetes",
+     "repos": [
+      "cortextrace"
+     ]
+    },
+    {
+     "declared": false,
+     "name": "Terraform",
      "repos": [
       "cortextrace"
      ]
@@ -2715,13 +2710,13 @@
  ],
  "totals": {
   "categories": 5,
-  "commits": 31,
+  "commits": 34,
   "forks": 0,
-  "languages": 7,
+  "languages": 13,
   "licensed": 1,
   "public_repos": 5,
   "stars": 2,
-  "technologies": 24
+  "technologies": 26
  },
  "user": {
   "created": "2025-11-24T04:19:28Z",
