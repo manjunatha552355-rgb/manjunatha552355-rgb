@@ -71,7 +71,7 @@ I design and build AI systems end to end, from data pipelines and model architec
 
 ## Open Source
 
-<a href="profile/CATALOG.md"><picture><source media="(max-width: 600px)" srcset="profile/generated/opensource-m.svg"><img src="profile/generated/opensource.svg" width="100%" alt="Open Source: Open-source licensed 1/5, Forks 0, Pull requests · 12 mo 5, External repos contributed to 1. Contributed to slshoerackmarketing-png/sl-shoe-rack"></picture></a>
+<a href="profile/CATALOG.md"><picture><source media="(max-width: 600px)" srcset="profile/generated/opensource-m.svg"><img src="profile/generated/opensource.svg" width="100%" alt="Open Source: Open-source licensed 1/5, Forks 0, Pull requests · 12 mo 6, External repos contributed to 1. Contributed to slshoerackmarketing-png/sl-shoe-rack"></picture></a>
 
 ## Repository Explorer
 
