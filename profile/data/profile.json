@@ -1,6 +1,6 @@
 {
  "activity": {
-  "active_days": 12,
+  "active_days": 11,
   "best_day": {
    "count": 16,
    "date": "2026-09-15"
@@ -8,10 +8,6 @@
   "commits": 41,
   "current_streak": 0,
   "days": [
-   [
-    "2025-12-26",
-    1
-   ],
    [
     "2025-12-27",
     0
@@ -1467,6 +1463,10 @@
    [
     "2026-12-25",
     0
+   ],
+   [
+    "2026-12-26",
+    0
    ]
   ],
   "external_repos": [
@@ -1475,9 +1475,9 @@
   "issues": 1,
   "longest_streak": 2,
   "pull_requests": 6,
-  "repos_created": 7,
+  "repos_created": 6,
   "reviews": 0,
-  "total": 55
+  "total": 54
  },
  "categories": [
   {
